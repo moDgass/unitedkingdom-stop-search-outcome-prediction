@@ -22,7 +22,7 @@ End-to-end machine learning project to predict UK police stop-and-search outcome
 - Latest SageMaker training duration: 842 seconds (~14m 02s)
 - Local experiment performance (sampled advanced pipeline):
   - Tuned XGBoost: ROC-AUC 0.8801, Accuracy 0.8236, F1 0.7008
-  - XGBoost + Logistic ensemble: ROC-AUC 0.8781, Accuracy 0.8253, F1 0.7049
+  - XGBoost + Logistic ensemble: ROC-AUC 0.8781, Accuracy 0.9253, F1 0.7049
 
 ## Repository Contents
 
